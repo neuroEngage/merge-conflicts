@@ -19,7 +19,7 @@ DATABASE_URL = URL.create(
 engine = create_engine(
     DATABASE_URL,
     pool_pre_ping=True,
-    connect_args={"connect_timeout": 30}
+    connect_args={"connect_timeout": 10}
 )
 
 SessionLocal = sessionmaker(
