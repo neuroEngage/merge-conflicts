@@ -12,7 +12,7 @@ app = FastAPI(
 @app.get("/")
 def root():
     return{
-        "message": "Data Quality Workbench API is running successfully."
+        "message": "Gith Hub Data Quality Workbench API is running successfully."
     }
 
 @app.get("/health")
