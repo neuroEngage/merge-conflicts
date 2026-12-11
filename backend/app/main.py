@@ -12,7 +12,7 @@ app = FastAPI(
 @app.get("/")
 def root():
     return{
-        "message": "GITHUB MAIN API is running successfully."
+        "message": "GITHUB MAIN API is running successfully.."
     }
 
 @app.get("/health")
